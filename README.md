@@ -4,7 +4,7 @@ I am passionate about continuous learning, especially in **Retrieval-Augmented G
 
 My primary languages are **Python** (backend services and AI/RAG pipelines) and **JavaScript** (**Vue** and **Node.js** for web applications), alongside **Rust** for performance-oriented systems and **Java** for object-oriented engineering.
 
-I value writing clean, maintainable code, keeping full control over my development environments, and prioritizing simplicity and efficiency.
+I value writing clean, maintainable code, keeping full control over my development environments (I use Arch, btw), and prioritizing simplicity and efficiency.
 
 ---
 
@@ -23,6 +23,7 @@ I value writing clean, maintainable code, keeping full control over my developme
   <img src="https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white" alt="CSS" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat&logo=archlinux&logoColor=white" alt="Arch Linux" />
 </p>
 
 <details>
