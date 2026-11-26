@@ -1,4 +1,4 @@
-I am a **Computer Science & Engineering** student at Alberto Hurtado University focused on building practical software and intelligent systems, from full-stack web platforms to AI-assisted tools.
+I am a **Computer Science & Engineering** student focused on building practical software and intelligent systems, from full-stack web platforms to AI-assisted tools.
 
 I am passionate about continuous learning, especially in **Retrieval-Augmented Generation (RAG)** architectures, backend development, and systems programming. I focus on turning real-world requirements into reliable software, such as building a full-stack legal-tech platform powered by vector embeddings, **PostgreSQL**, and **Gemini** models.
 
